@@ -1,0 +1,41 @@
+@import '../animations';
+
+#my-work
+{
+    @include section-dark-alt;
+    min-height:100vh;
+    .container
+    {
+        // background: rgba(255, 255, 255, 0.25);
+        // border: 1px solid rgba(255, 255, 255, 0.3);
+        padding:50px;
+        border-radius: 45px;
+        opacity:0;
+        max-width:85%;
+        p 
+        {
+            padding:1.5em;
+        }
+
+    }
+    &.animate
+    {
+        .container
+        {
+            opacity:0;
+            animation:fade-in 2s forwards;
+        }
+        
+    }
+
+}
+
+@media (min-width : $media_medium)
+{
+
+}
+
+@media (min-width : $media_large)
+{
+    
+}

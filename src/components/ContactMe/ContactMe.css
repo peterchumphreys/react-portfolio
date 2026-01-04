@@ -1,0 +1,97 @@
+section#contact-me
+{
+  padding-bottom: 0 !important;
+
+    /* &.animate
+    {
+        .container
+        {
+            animation:fade-in 1s forwards;
+            opacity:1;
+        }
+    } */
+}
+
+
+section#contact-me.container
+{
+  opacity:0;
+}
+section#contact-me .cls-1
+{
+  fill:var(--color-footer-overlay);
+  /* opacity:.35; */
+}
+
+form#contact {
+  padding-top:15px;
+  padding-bottom:75px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:1em;
+}
+
+form#contact .input-group, form#contact .textarea-group {
+  flex:100%;
+}
+      
+form#contact .input-group#fuddy-wuddy-huddy-buddy {
+  position:absolute;
+  left:-8000px;
+}
+
+form#contact input, form#contact textarea{
+  letter-spacing: 1px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  width:100%;
+  background-color:transparent;
+  border:var(--border-primary);
+  padding:1em
+}
+
+form#contact textarea{
+  height:220px;
+}
+
+form#contact input, form#contact select, form#contact textarea{
+  color: #fff;
+}
+
+form#contact ::placeholder {
+  font-weight: 100;
+  color: rgba(255,255,255,.85);
+}
+
+form#contact ::-webkit-input-placeholder { /* WebKit, Blink, Edge */
+    color: rgba(255,255,255,.85);
+}
+:-moz-placeholder { /* Mozilla Firefox 4 to 18 */
+    color: rgba(255,255,255,.85);
+    opacity:  1;
+}
+form#contact ::-moz-placeholder { /* Mozilla Firefox 19+ */
+    color: rgba(255,255,255,.85);
+    opacity:  1;
+}
+form#contact :-ms-input-placeholder { /* Internet Explorer 10-11 */
+    color: rgba(255,255,255,.85);
+}
+
+form#contact .error-text {
+    color:red;
+    opacity:0;
+}
+
+@media (min-width : 768px)
+{
+
+}
+
+@media (min-width : 992px)
+{
+  form#contact .input-group {
+    flex:48%;
+  }
+    
+}

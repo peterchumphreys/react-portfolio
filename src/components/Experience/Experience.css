@@ -1,0 +1,21 @@
+.experience-item {
+  padding-bottom: 2em;
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+
+.experience-item .experience-overview {
+  font-style: italic;
+}
+
+.experience-item ul li{
+  padding: 3px 0;
+}
+
+.experience-header {
+  border-bottom:var(--border-primary);
+  border-bottom-width: 2px;
+  padding:0 0 10px 0;
+  margin-bottom:10px;
+}

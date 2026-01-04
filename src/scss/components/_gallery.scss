@@ -1,0 +1,240 @@
+@import '../animations'; 
+//Gallery
+.gallery
+{
+    display:grid;
+    grid-gap: 15px;
+    .gallery-item
+    {
+        display: none;
+        transition:1s;
+        position: relative;
+        overflow: hidden;
+        background-color:$gradient_primary;
+        
+        border-radius:35px;
+        // box-shadow: 2px 2px 2px #000;
+        // border: 1px solid rgba(255, 255, 255, 0.3);
+
+        &:hover .glass-overlay  {
+            
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+        }
+        .glass-overlay 
+        {
+            height: 100%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            background: rgba(255, 255, 255, 0.14);
+            // background: radial-gradient(rgba(27, 54, 100, .5),rgba(0, 88, 128, .95));
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(0.1px);
+            -webkit-backdrop-filter: blur(0.1px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            position: absolute;
+        }
+
+        &.active
+        {
+            animation: fade-in 1s ease forwards;
+            display:inline-block;
+            opacity:1;
+            transform: translateX(0);
+            &.inactive
+            {
+                
+                animation: fade-out 1s ease forwards;
+            }
+        }
+
+    
+        a
+        {
+            & > *
+            {
+                -webkit-transition: all ease 1s;
+                -moz-transition: all ease 1s;
+                transition: all ease 1s;
+            }
+            &:hover
+            {
+                cursor:pointer;
+            }
+
+            img
+            {
+                opacity:1;
+                transition:.6s;
+                height:100%;
+                max-height: 100%;
+                width: 100%;
+                object-fit: cover;
+                position:absolute;
+            }
+        
+            .overlay-text-container
+            {
+                z-index:99;
+                display:flex;
+                flex-direction: column;
+                justify-content: center;
+                text-align:center;
+                height: 100%;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width:100%;
+                color:#fff;
+                position: absolute;
+                margin: 0;
+                padding:30px;
+                opacity:0;
+                h3 {
+                    font-family: 'Mulish', sans-serif;
+                    font-size: 36px;
+                }
+            }
+
+            &:hover
+            {
+                img
+                {
+                    scale:1.15;
+                    transform: rotate(5deg);
+                    // opacity: .05;
+                }
+                .overlay-text-container
+                {
+                    opacity: 1;
+                }
+            }
+        }
+    }
+}
+
+.filter-list
+{
+    text-align: center;
+    padding-bottom:15px;
+    display:flex;
+    justify-content: center;
+    gap:15px;
+    .filter
+    {
+        padding:15px;
+        border-radius:25px;
+        font-size:20px;
+        box-shadow: 5px 5px;
+        &.active
+        {
+            background-color:$color_tertiary;
+            color:$color_white;
+            box-shadow: 5px 5px $color_primary;
+        }
+        &:hover.active
+        {
+            background-color:initial;
+            color:$color_primary;
+            box-shadow: 5px 5px $color_primary;
+        }
+        &:hover:not(.active)
+        {
+            border-color:$color_highlight
+        }
+    }
+}
+
+@media (min-width: $media_medium)
+{
+    .gallery
+    {
+        aspect-ratio: 1;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+        
+        .gallery-item.active
+        {
+            //Default SWTC  
+        //    &.item-a
+        //     {
+        //         grid-column:1/4;
+        //         grid-row:1/3;
+        //     }
+        //     //Default Sherwin-Willliams
+        //     &.item-b
+        //     {
+        //         grid-column:4/6;
+        //         grid-row:1/3;
+        //     }
+        //     ////Default Organic Farms
+        //     &.item-c
+        //     {
+        //         grid-column:6/8;
+        //         grid-row:1/3;
+        //     }
+        //     //Default Ray-Ban
+        //     &.item-d
+        //     {
+        //         grid-column:1/3;
+        //         grid-row:3/6;
+        //     }
+        //     //Default Forever Bank and Trust
+        //     &.item-e
+        //     {
+        //         grid-column:3/6;
+        //         grid-row:3/5;
+        //     }
+        //     //Default Majestic
+        //     &.item-f
+        //     {
+        //         grid-column:6/8;
+        //         grid-row:3/5;
+        //     }
+        //     //Default Low-Poly
+        //     &.item-g
+        //     {
+        //     }
+        //     //Default Studdy Buddy
+        //     &.item-h
+        //     {
+        //     }
+        //     //Default Lyric Poster
+        //     &.item-i
+        //     {
+        //         grid-column:1/3;
+        //     }
+            
+        //     //Default Infinitum
+        //     &.item-j
+        //     {
+        //         grid-column: 3/5;
+        //         grid-row:6/8;
+
+        //     }
+            
+        //     //Default Skipper
+        //     &.item-k
+        //     {
+        //         grid-column:1/3;
+        //     }
+        //     //Default Sprinkles
+        //     &.item-l
+        //     {
+        //         grid-column:5/8;
+        //         grid-row: 5/8;
+        //     }
+            
+
+        }
+    }
+}
+
+@media (min-width: $media_large)
+{
+}
+
+
+

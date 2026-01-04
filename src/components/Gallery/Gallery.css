@@ -1,0 +1,113 @@
+.gallery
+{
+    display:grid;
+    grid-gap: 15px;
+}
+
+.gallery-item
+{
+    /* display: none; */
+    position: relative;
+    overflow: hidden;
+    background-color:var(--color-primary);
+    border-radius:35px;
+    /* // box-shadow: 2px 2px 2px #000; */
+    /* // border: 1px solid rgba(255, 255, 255, 0.3); */
+}
+
+/* .gallery-item:hover .glass-overlay  {
+        
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.glass-overlay {
+      height: 100%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      background: rgba(255, 255, 255, 0.14);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(0.1px);
+      -webkit-backdrop-filter: blur(0.1px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      position: absolute;
+  }
+
+  .gallery-item.active
+  {
+      animation: fade-in 1s ease forwards;
+      display:inline-block;
+      opacity:1;
+      transform: translateX(0);
+  }
+
+  .gallery-item a.modal-trigger {
+
+  }
+
+  .gallery-item a.modal-trigger & > * {
+      -webkit-transition: all ease 1s;
+      -moz-transition: all ease 1s;
+      transition: all ease 1s;
+  }
+ */
+
+.gallery-item img {
+  opacity:1;
+  transition:.6s;
+  height:100%;
+  max-height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position:absolute;
+}
+
+a.modal-trigger:hover {
+  cursor:pointer;
+}
+.modal-trigger:hover > img {
+  scale:1.15;
+  transform: rotate(5deg);
+  opacity: .65;
+  filter: blur(5px);
+}
+
+.modal-trigger:hover > .overlay-text-container {
+  opacity: 1;
+}
+
+.overlay-text-container {
+  /* z-index:99; */
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align:center;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width:100%;
+  color:#fff;
+  position: absolute;
+  margin: 0;
+  padding:30px;
+  opacity:0;
+  font:'Futura';
+  -webkit-transition: all ease 1s;
+  -moz-transition: all ease 1s;
+  transition: all ease 1s;
+}
+
+@media (min-width: 768px) {
+  .gallery {
+    aspect-ratio: 1;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  
+}

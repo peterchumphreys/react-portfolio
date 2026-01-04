@@ -1,0 +1,156 @@
+:root {
+  /* Colors */
+  --color-primary: rgba(22,43,80,1);
+  --color-primary-transparent: rgba(27, 54, 100, .95);
+  --color-secondary: rgba(38,74,138,1);
+  --color-secondary-transparent: rgba(38,74,138,.95);
+  --color-tertiary: rgba(50,98,182,1);
+  --color-tertiary-transparent: rgba(50,98,182,.35);
+  --color-highlight: rgba(255, 102, 102, 1);
+  --color-light: white;
+  --color-footer-overlay:rgba(104, 127, 155,.35);
+  --color-modal-background:rgba(0,0,0,.8);
+  /* --color-modal-button:rgba(0,155,155,.8); */
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(90.012deg, rgba(22, 43, 80, 94%) 27%, rgba(27, 54, 100, 94%) 38%, rgba(38, 74, 138, 94%) 59%, rgba(50, 98, 182, 94%) 84%);
+  --gradient-primary-light: linear-gradient(90.012deg, rgba(22, 43, 80, 94%) 27%, rgba(27, 54, 100, 94%) 38%, rgba(38, 74, 138, 94%) 59%, rgba(50, 98, 182, 94%) 84%);
+
+  --gradient-primary-semi-transparent:linear-gradient(to right, var(--color-primary-transparent), var(--color-secondary-transparent), var(--color-tertiary-transparent));
+
+  --bg-primary: var(--gradient-primary), url("/src/assets/images/code-background.jpg");
+  --bg-primary-light: var(--gradient-primary-light), url("/src/assets/images/code-background.jpg");
+  --font-light: white;
+
+  /* Borders */
+  --border-light : 1px solid var(--color-light);
+  --border-highlight : 1px solid var(--color-highlight);
+  --border-primary : 1px solid var(--color-light);
+
+  /* Shadows */
+  --text_shadow_1 : 1px 1px 1px #000;
+  --text_shadow_2 : 2px 2px 2px #000;
+  --box_shadow_1 : 2px 2px 2px #000;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.scroll-disabled {
+  height: 100vh !important;;
+  overflow: hidden !important;;
+}
+
+section {
+  padding-top: 5rem !important;
+  padding-bottom: 5rem !important;
+}
+
+/* Universal Styles */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin:0;
+}
+
+/* Get rid of obnoxious black line around inputs/textareas in Chrome */
+*, *:focus, *:hover {
+    outline: none;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+    height:100%;
+}
+
+body {
+    height:100%;
+}
+
+a, li , i {
+    text-decoration: none;
+	-webkit-transition: all ease .5s;
+	-moz-transition: all ease .5s;
+	transition: all ease .5s;
+}
+
+.icon{
+	width:40px;
+}
+
+/* Layout */
+.section-bg {
+  background:var(--bg-primary);
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment: fixed;
+}
+.light .section-bg {
+  background:var(--bg-primary-light);
+}
+
+.section-bg  > * {
+  color:var(--color-light);
+  /* min-height: 50vh; */
+}
+
+.description-container {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  max-width: 800px;
+}
+
+
+  /* --media_small : 576px;
+  --media_medium: 768px;
+  --media_large : 992px;
+  --media_xlarge : 1200px; */
+
+
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
